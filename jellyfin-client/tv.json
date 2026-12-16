@@ -1,0 +1,15 @@
+{
+    "schema":  1,
+    "build":  1554779,
+    "version":  "0.1.0",
+    "min_supported_build":  1,
+    "notes":  "Jelly Client: in-app updates",
+    "published_at":  "2026-12-15T00:25:13Z",
+    "apk":  {
+                "armeabi-v7a":  {
+                                    "url":  "https://daz224.github.io/captain-apps-releases/jellyfin-client/JellyClient-1553779-armeabi-v7a.apk",
+                                    "sha256":  "e44a37f2e294e2ecf156b964f06e1b9e3b56474422f68ec55f95aa667f09ea45",
+                                    "size":  35365481
+                                }
+            }
+}

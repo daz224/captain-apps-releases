@@ -1,0 +1,20 @@
+{
+    "schema":  1,
+    "build":  1555779,
+    "version":  "0.1.0",
+    "min_supported_build":  1,
+    "notes":  "Jelly Client: in-app updates",
+    "published_at":  "2026-12-15T00:25:13Z",
+    "apk":  {
+                "arm64-v8a":  {
+                                  "url":  "https://daz224.github.io/captain-apps-releases/jellyfin-client/JellyClient-1553779-arm64-v8a.apk",
+                                  "sha256":  "430b4385dfe9a17b05741e69f4f5ca32c3a349d300abf59a4fe03257cbe52b98",
+                                  "size":  40216561
+                              },
+                "armeabi-v7a":  {
+                                    "url":  "https://daz224.github.io/captain-apps-releases/jellyfin-client/JellyClient-1553779-armeabi-v7a.apk",
+                                    "sha256":  "e44a37f2e294e2ecf156b964f06e1b9e3b56474422f68ec55f95aa667f09ea45",
+                                    "size":  35365481
+                                }
+            }
+}

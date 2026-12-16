@@ -1,0 +1,20 @@
+{
+    "schema":  1,
+    "build":  1558339,
+    "version":  "0.2.0",
+    "min_supported_build":  1,
+    "notes":  "Fixed: the old server address no longer comes back after signing in again",
+    "published_at":  "2026-12-16T19:07:37Z",
+    "apk":  {
+                "arm64-v8a":  {
+                                  "url":  "https://daz224.github.io/captain-apps-releases/captain-remote/CaptainRemote-1556339-arm64-v8a.apk",
+                                  "sha256":  "4aa3e9b466eea899a7d5343248fdf1e15761ff6d856c98ba88471f4558fb4675",
+                                  "size":  49571624
+                              },
+                "armeabi-v7a":  {
+                                    "url":  "https://daz224.github.io/captain-apps-releases/captain-remote/CaptainRemote-1556339-armeabi-v7a.apk",
+                                    "sha256":  "e4c7e310d5ef7e32b8a8c922123950d7a8cbf377121956ea760e295e2302c1d6",
+                                    "size":  45425054
+                                }
+            }
+}
